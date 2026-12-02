@@ -117,7 +117,7 @@ let qrCountdown = null;
 
 // QR Code 內容
 const qrLoginURL =
-    "https://binding.openpoint.com.tw/auth/service/login";
+    "https://raw.githubusercontent.com/ChloeChongQ/FJ115_Web_Books/main/images.jpeg";
 
 // 產生 QR Code
 function generateQRCode() {
