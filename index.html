@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>博客來會員登入頁面</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <div class="container">
+
+        <header>
+            <img class="logo" src="books_logo.jpg" alt="博客來logo">
+            <div class="searchBox">
+                <input id="key" class="search_key" type="text" placeholder="請輸入關鍵字">
+
+                <!-- 下拉選單 -->
+                <div class="selectBox">
+                    <select> Key
+                        <option>全館</option>
+                        <option>中文書</option>
+                        <option>外文書</option>
+                        <option>雜誌</option>
+                    </select>
+                </div>
+
+                <!-- 搜尋按鈕 -->
+                <button class="searchBtn">
+                    <span class="searchIcon"></span>
+                </button>
+
+            </div>
+        </header>
+
+
+        <div class="contentBlock">
+
+            <img id="adv" src="adversite.jpg" alt="廣告圖">
+
+            <div id="loginBox">
+                <img src="memberLoginFont.jpeg" class="title_box" alt="會員登入"></>
+                <!-- 登入方式切換 -->
+                <div class="caseBlock">
+
+                    <button type="button" class="loginCase active" data-tab="account">
+                        帳號或Email登入
+                    </button>
+
+                    <button type="button" class="loginCase" data-tab="phone">
+                        手機登入
+                    </button>
+
+                </div>
+
+                <!-- 登入內容 -->
+                <div class="loginContent">
+
+                    <!-- 帳號登入 -->
+                    <div id="accountLogin" class="loginPanel">
+
+                        <div class="insertBox">
+                            <input type="text" class="toggleInput" placeholder="帳號ID或email">
+
+                            <button type="button" class="eyeIcon" aria-label="隱藏內容">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" />
+                                    <circle cx="12" cy="12" r="3" />
+
+                                </svg>
+                            </button>
+                        </div>
+
+                        <div class="insertBox">
+                            <input type="text" class="toggleInput" placeholder="密碼 Password">
+
+                            <button type="button" class="eyeIcon" aria-label="顯示密碼">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" />
+                                    <circle cx="12" cy="12" r="3" />
+
+                                </svg>
+                            </button>
+                        </div>
+
+                    </div>
+
+                    <!-- 手機登入 -->
+                    <div id="phoneLogin" class="loginPanel" hidden>
+                        <div class="insertBox phoneInput">
+
+                            <span class="countryCode">+886</span>
+
+                            <input type="tel" class="toggleInput" placeholder="手機">
+
+                            <button type="button" class="eyeIcon" aria-label="隱藏內容">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" />
+                                    <circle cx="12" cy="12" r="3" />
+
+                                </svg>
+                            </button>
+
+                        </div>
+
+                        <div class="insertBox">
+                            <input type="text" class="toggleInput" placeholder="密碼 Password">
+
+                            <button type="button" class="eyeIcon" aria-label="顯示密碼">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" />
+                                    <circle cx="12" cy="12" r="3" />
+
+                                </svg>
+                            </button>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="buttonBlock">
+                    <a id="loginBtn" class="button"><span class="loginText">登入</span></a>
+
+                    <a id="loginQRBtn" class="button" href="https://binding.openpoint.com.tw/auth/service/login">
+                        <img class="logosize" src="btnQRCodeWhite.jpg">
+                        <span class="buttonText">使用QRcode登入</span>
+                    </a>
+                </div>
+
+                <div class="info">
+                    <a href="https://cart.books.com.tw/member/forgot">忘記帳號密碼</a>
+                    <span>&nbsp｜ 還不是會員? </span>
+                    <a href="https://cart.books.com.tw/member/join_validate">加入會員</a>
+
+                </div>
+
+                <h4 class="title_case">更多登入方式</h4>
+                <div class="buttonBlock">
+                    <a id="uniopen" class="button" href="https://binding.openpoint.com.tw/auth/service/login">
+                        <img class="logosize" src="uniopen_logo.svg">
+                        <span class="buttonText">使用uniopen登入</span>
+                    </a>
+
+                    <a id="fb" class="button" href="https://www.facebook.com/login.php">
+                        <img class="logosize" src="logo-fb.svg">
+                        <span class="buttonText">使用Facebook登入</span>
+                    </a>
+
+                    <a id="line" class="button">
+                        <img class="logosize" src="logo-line.svg">
+                        <span class="buttonText">使用Line登入</span>
+                    </a>
+                </div>
+
+
+            </div>
+        </div>
+
+        <footer>
+            <p>博客來數位科技股份有限公司&emsp; 地址：114063 台北市內湖區石潭路159號3樓</p>
+            <p>Copyright © since 1995 books.com.tw All Rights Reserved.</p>
+
+
+
+        </footer>
+
+    </div>
+
+    <!-- 彈出式視窗 -->
+    <div id="successModal" class="modal">
+
+        <div class="modalContent">
+
+            <!-- 右上角關閉按鈕 -->
+            <button type="button" class="closeModal" id="closeModal">
+                &times;
+            </button>
+
+            <h3>已獲取你的資料</h3>
+        </div>
+    </div>
+    <!-- QR Code 登入彈出視窗 -->
+    <div id="qrModal" class="qrModal">
+
+        <div class="qrModalContent">
+
+            <!-- 標題與關閉按鈕 -->
+            <button type="button" class="qrClose" id="qrClose">
+                &times;
+            </button>
+
+            <h1 class="qrTitle">使用 QR CODE 登入</h1>
+
+            <p class="qrSubtitle">
+                使用博客來 APP 掃描 QR Code 登入
+            </p>
+
+            <!-- 倒數時間 -->
+            <div class="qrInfo">
+                QR Code 有效時間
+                <span id="qrTimer">03:00</span>
+            </div>
+
+            <!-- 網頁識別碼 -->
+            <div class="qrIdentify">
+                網頁識別碼：<strong id="qrCodeID">XANJ</strong>
+            </div>
+
+            <!-- QR Code -->
+            <div id="qrcode"></div>
+
+            <!-- 重新產生 -->
+            <button type="button" class="qrRefresh" id="qrRefresh">
+                ↻ 重新產生
+            </button>
+
+            <!-- 使用說明 -->
+            <p class="qrDescription">
+                請開啟博客來 APP，點擊「搜尋列旁相機圖示」，
+                選擇「開啟相機掃條碼 / QR Code功能」，
+                掃描上方 QR Code 圖片進行登入
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="login.js" defer></script>
+</body>
+
+</html>
