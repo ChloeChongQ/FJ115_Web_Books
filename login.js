@@ -91,14 +91,14 @@ const lineBtn = document.getElementById("line");
 loginBtn.addEventListener("click", function (event) {
     event.preventDefault();
 
-    alert("已獲取你的資料");
+    alert("(ΦωΦ) 已獲取你的資料");
 });
 
 // LINE 登入：跳出相同提示視窗
 lineBtn.addEventListener("click", function (event) {
     event.preventDefault();
 
-    alert("已獲取你的資料");
+    alert("(▼ω▼) 你的資料我收下了！");
 });
 
 // 取得 HTML 元素
